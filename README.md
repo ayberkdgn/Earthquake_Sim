@@ -60,7 +60,9 @@ Instead of passive slides or text-only guides, the simulation places the player 
 
 ## Media & Demo
 
-> *Add gameplay screenshots, a short GIF, or a YouTube walkthrough link here to showcase the simulation in action.*
+[![Watch the Demo Video](https://img.youtube.com/vi/bM6d8lmSqo4/hqdefault.jpg)](https://www.youtube.com/watch?v=bM6d8lmSqo4)
+
+**[Watch Gameplay Demo on YouTube](https://www.youtube.com/watch?v=bM6d8lmSqo4)**
 
 ---
 
