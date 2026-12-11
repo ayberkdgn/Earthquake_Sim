@@ -66,8 +66,11 @@ Instead of passive slides or text-only guides, the simulation places the player 
 
 ---
 
-## Author
+## Authors
 
 **Ayberk Doğan**  
 - GitHub: [@ayberkdgn](https://github.com/ayberkdgn)
 - Email: ayberk.03dogan@gmail.com
+
+**Emir Bekar**  
+- GitHub: [@emiukob](https://github.com/emiukob)
